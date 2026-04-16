@@ -35,10 +35,10 @@ body {
 .alt {
     height: 65%;
     width: 95%;
-    border: 1px solid white;
     display: flex;
     justify-content: space-between;
     align-items: center;
+
 }
 .alt_sol {
     width: 65%;
@@ -49,13 +49,71 @@ body {
     justify-content: space-evenly;
     align-items: center;
 }
-.ssol {
-    width: 98%;
-    height: 98%;
-    border: 3px solid white;
+.alt_sag {
+    width: 30%;
+    height: 100%;
+    border: 5px solid white;
+    background-color: bisque;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-direction: column;
 }
-.sol_ust , .sol_alt {}
+
+
+.ssol {
+    width: 98%;
+    height: 98%;
+    border: 3px solid white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+}
+.sol_ust , .sol_alt {
+    width: 95%;
+    height: 33%;
+    border: 1px solid white;
+}
+.sol_orta{
+    width: 95%;
+    height: 27%;
+    border: 1px solid white;
+    background-color: aqua;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+}
+.sol_orta div {
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sol_alt {background-color: aqua;}
+.sol_ust { border: none;}
+.sol_alt {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+}
+.sol_alt div {
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sag_ust {
+    height: 15%;
+    width: 80%;
+}
+.sag_alt {
+    height: 55%;
+    width: 90%;
+}
+.sag_asagi {
+    height: 30%;
+    width: 90%;
+}
