@@ -36,4 +36,26 @@ body {
     height: 65%;
     width: 95%;
     border: 1px solid white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
+.alt_sol {
+    width: 65%;
+    height: 100%;
+    border: 3px solid white;
+    background-color: bisque;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.ssol {
+    width: 98%;
+    height: 98%;
+    border: 3px solid white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+}
+.sol_ust , .sol_alt {}
